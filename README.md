@@ -22,10 +22,68 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+smiley.html
 
+<html>
+<head>
+    <title>HTML 5 CANVAS</title>
+</head>
+<body bgcolor="darkblue">
+<center>
+<canvas id="myCanvas" width="700" height="650"></canvas>
+<script>
+    var c = document.getElementById("myCanvas");
+    var ctx = c.getContext("2d");
+    ctx.beginPath();
+    ctx.arc(400, 300, 250, 0, 2*Math.PI);
+    ctx.fillStyle = "red";
+    ctx.fill();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "black";
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(300, 240, 45, 0, 2*Math.PI);
+    ctx.fillStyle = "white";
+    ctx.fill();
+    ctx.strokeStyle = "black";
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(500, 240, 45, 0, 2*Math.PI);
+    ctx.fillStyle = "white";
+    ctx.fill();
+    ctx.strokeStyle = "blue";
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(300, 240, 22, 0, 2*Math.PI);
+    ctx.fillStyle = "blue";
+    ctx.fill();
+    ctx.beginPath();
+    ctx.arc(500, 240, 22, 0, 2*Math.PI);
+    ctx.fillStyle = "blue";
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(260, 380);
+    ctx.arc(400, 380, 140, 0, Math.PI);
+    ctx.lineTo(260, 380);
+    ctx.fillStyle = "lightgreen";
+    ctx.fill();
+    ctx.strokeStyle = "blue";
+    ctx.stroke();
+    ctx.font = "bold 50px Arial";
+    ctx.fillStyle = "lightgreen";
+    ctx.fillText("JOHN RYAN A", 310, 650);
+</script>
+</center>
+</body>
+</html>
+
+```
 
 
 ## OUTPUT
+
+![alt text](smileyweb/smileyapp/static/smiley.png)
 
 
 
